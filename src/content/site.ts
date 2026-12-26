@@ -8,6 +8,7 @@ export const NAV_LINKS = [
   { label: "About", hash: "about" },
   { label: "Ventures", hash: "ventures" },
   { label: "Experience", hash: "experience" },
+  { label: "Awards", hash: "awards" },
   { label: "Contact", hash: "contact" },
 ] as const;
 
@@ -39,7 +40,7 @@ export const SKILLS = [
 ];
 
 export const FACTS = [
-  ["School", "Nguyen Tat Thanh High School, Hanoi"],
+  ["School", "Nguyen Tat Thanh Lower and Upper Secondary School"],
   ["Class of", "2027"],
   ["GPA", "9.6 / 10"],
   ["IELTS", "8.0"],

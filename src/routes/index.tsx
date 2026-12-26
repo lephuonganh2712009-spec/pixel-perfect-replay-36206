@@ -5,6 +5,7 @@ import { Hero } from "@/components/home/hero";
 import { Impact } from "@/components/home/impact";
 import { Ventures } from "@/components/home/ventures";
 import { Experience } from "@/components/home/experience";
+import { Awards } from "@/components/home/awards";
 import { About } from "@/components/home/about";
 import { Skills } from "@/components/home/skills";
 import { Contact } from "@/components/home/contact";
@@ -37,6 +38,7 @@ function Home() {
       <Ventures />
       <Marquee items={["Proof, not promises"]} tone="powder" />
       <Experience />
+      <Awards />
       <Skills />
       <Contact />
     </>
